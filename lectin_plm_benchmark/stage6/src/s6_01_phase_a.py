@@ -1,4 +1,4 @@
-"""Phase A checks for the BMC submission: (1) cluster counts by definition, (2) unique-protein and cluster-weighted sensitivity of the full-length comparison,
+"""Phase A checks for the submission: (1) cluster counts by definition, (2) unique-protein and cluster-weighted sensitivity of the full-length comparison,
 (3) paired full-length against lectin-region accuracy on identical external accessions. Run this file with python inside the analysis container (firesimulations/md-analysis:2.11.0-r1), with the project root mounted as the working directory."""
 from __future__ import annotations
 import csv, json, math

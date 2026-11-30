@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+Journal name removed from the README, data dictionary and script docstrings.
+
 ## 1.0.2
 
 Figure 1 script: comparator label.

@@ -1,4 +1,4 @@
-"""New figures for the BMC manuscript, all drawn from saved predictions and embeddings:
+"""New figures for the manuscript, all drawn from saved predictions and embeddings:
  fig12 shared errors (UpSet-style), fig13 clade interaction matrix, fig14 prediction recovery after domain interventions, fig15 embedding displacement field.
 Run with python inside the analysis container (firesimulations/md-analysis:2.11.0-r1), project root mounted as the working directory."""
 from __future__ import annotations
