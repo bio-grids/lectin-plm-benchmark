@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+lectin_plm_benchmark/data/
+lectin_plm_benchmark/outputs/
+lectin_plm_benchmark/models/
+prior_curation/

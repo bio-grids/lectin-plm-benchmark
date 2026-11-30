@@ -1,0 +1,5 @@
+image,role,programs,registry_digest_linux_amd64,version_doi
+firesimulations/md-analysis:2.11.0-r1,"Python analysis, structure and statistics",MDAnalysis 2.11.0,sha256:81ec0c179939b010656c0be9e353237aa8d3213ac8f0c21f735865749256345d,10.5281/zenodo.24628522
+firesimulations/interaction-profiler:3.0.1-r1,PLIP 3.0.1 and molecular renderings,PLIP 3.0.1,sha256:4c68945086dfbbcb1a9f7442988e802a70450c58debe42d6b05042c395d5ffa7,10.5281/zenodo.24628531
+firesimulations/esm:2-cuda12.8-r1,ESM-2 embeddings (GPU),"ESM-2 weights esm2_t33_650M_UR50D, esm2_t12_35M_UR50D; Transformers 5.23.0",sha256:cc5a8ec771a3fd01d78d73fe1e2f660276d51b96cc958d8de11186d13d4fea5d,10.5281/zenodo.24628467
+firesimulations/phylo:1.0-hmmer-r1,"MMseqs2, MAFFT, IQ-TREE 2, HMMER 3.4",MMseqs2 15-6f452; MAFFT 7.505; IQ-TREE 2.0.7; HMMER 3.4,sha256:bc0cf8ab40c12dfb6f5250decb14770432f1023a815e0e1a31276afe9aee5581,10.5281/zenodo.24628087

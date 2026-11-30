@@ -1,0 +1,66 @@
+project:
+  id: lectin_plm_benchmark
+  title: "Homology-Aware Benchmarking of Protein Language Models for Plant Lectin Classification"
+  frozen_artifact: "artifact_registry/release-1.yaml"
+  timezone: "Asia/Dhaka"
+
+taxonomy:
+  target_kingdom_name: "Viridiplantae"
+  taxonomy_id: 33090
+
+sequence_qc:
+  min_len: 40
+  max_len: 3000
+  sliding_window_threshold: 1024
+  allowed_aas: "ACDEFGHIKLMNPQRSTVWY"
+  allow_silent_truncation: false
+
+clustering:
+  tool: "mmseqs2"
+  thresholds: [0.30, 0.50, 0.70, 0.90]
+  coverage: 0.80
+  cov_mode: 0
+  threads: 4
+
+adequacy:
+  min_family_sequences: 20
+  min_family_clusters_30: 5
+  min_temporal_family_sequences: 5
+
+temporal_cutoff:
+  esm2_uniref50_cutoff: "2021-04-30"
+  cutoff_note: "UniRef50 April 2021 release for ESM-2 pretraining; verify in model card"
+
+splits:
+  random_seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  bootstrap_resamples: 2000
+
+schema:
+  lectin_master_columns:
+    - record_id
+    - uniprot_acc
+    - pdb_ids
+    - organism
+    - taxon_id
+    - lineage_order
+    - lectin_fold
+    - lectin_class
+    - lectin_family
+    - evidence_tier
+    - seq_len
+    - domain_start
+    - domain_end
+    - source_release
+  domain_instances_columns:
+    - record_id
+    - uniprot_acc
+    - domain_index
+    - domain_start
+    - domain_end
+    - domain_len
+    - multidomain_flag
+    - label_source
+    - crop_source
+    - interpro_id
+    - pfam_id
+    - requires_sliding_window

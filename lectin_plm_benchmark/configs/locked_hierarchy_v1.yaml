@@ -1,0 +1,30 @@
+locked_at_utc06: '2026-11-26T15:08:10.955275+06:00'
+primary_endpoint: Macro-F1 on 30% cluster-disjoint splits
+eligible_families:
+- GNA-like (monocot)
+- Hevein / chitin-binding
+- Jacalin-related
+- Legume lectin (L-type)
+eligible_classes:
+- Jacalin-like
+- L-type (legume lectin)
+- Monocot-lectin like
+- hevein-like
+eligible_folds:
+- b-prism I
+- b-prism II
+- b-sandwich / ConA-like
+- small protein / Knottin
+excluded_below_floor_families:
+- Amaranthin
+- C-type lectin
+- CrCVNH
+- Ginkbilobin-2
+- LysM
+- Malectin
+- Nictaba
+- PP2
+- Phloem protein 2 (PP2)
+- Ricin-B
+- RobpsCRA
+- TCLL

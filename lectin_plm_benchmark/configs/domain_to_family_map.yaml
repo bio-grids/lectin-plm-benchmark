@@ -1,0 +1,125 @@
+# Deterministic mapping from Pfam / InterPro domain accessions to canonical plant lectin hierarchy
+# Never auto-assign generic "lectin" labels; records without a UniLectin3D or mapped domain go to exclusion_log.csv.
+
+pfam_to_hierarchy:
+  PF00139:
+    lectin_fold: "b-sandwich / ConA-like"
+    lectin_class: "L-type (legume lectin)"
+    lectin_family: "Legume lectin (L-type)"
+  PF00652:
+    lectin_fold: "b-trefoil"
+    lectin_class: "Ricin-like"
+    lectin_family: "Ricin-B"
+  PF14200:
+    lectin_fold: "b-trefoil"
+    lectin_class: "Ricin-like"
+    lectin_family: "Ricin-B"
+  PF01419:
+    lectin_fold: "b-prism I"
+    lectin_class: "Jacalin-like"
+    lectin_family: "Jacalin-related"
+  PF01453:
+    lectin_fold: "b-prism II"
+    lectin_class: "Monocot-lectin like"
+    lectin_family: "GNA-like (monocot)"
+  PF00187:
+    lectin_fold: "small protein / Knottin"
+    lectin_class: "hevein-like"
+    lectin_family: "Hevein / chitin-binding"
+  PF07468:
+    lectin_fold: "b-trefoil"
+    lectin_class: "Amaranthin-like"
+    lectin_family: "Amaranthin"
+  PF02469:
+    lectin_fold: "LysM"
+    lectin_class: "LysM-like"
+    lectin_family: "LysM"
+  PF14541:
+    lectin_fold: "PP2"
+    lectin_class: "PP2-like"
+    lectin_family: "Phloem protein 2 (PP2)"
+  PF18207:
+    lectin_fold: "Nictaba"
+    lectin_class: "Nictaba-like"
+    lectin_family: "Nictaba"
+  PF04970:
+    lectin_fold: "b-trefoil"
+    lectin_class: "EUL-like"
+    lectin_family: "EUL"
+  PF01704:
+    lectin_fold: "b-sandwich / Malectin"
+    lectin_class: "Malectin-like"
+    lectin_family: "Malectin"
+  PF00059:
+    lectin_fold: "C-type lectin"
+    lectin_class: "C-type"
+    lectin_family: "C-type lectin"
+
+interpro_to_hierarchy:
+  IPR001220:
+    lectin_fold: "b-sandwich / ConA-like"
+    lectin_class: "L-type (legume lectin)"
+    lectin_family: "Legume lectin (L-type)"
+  IPR000772:
+    lectin_fold: "b-trefoil"
+    lectin_class: "Ricin-like"
+    lectin_family: "Ricin-B"
+  IPR001229:
+    lectin_fold: "b-prism I"
+    lectin_class: "Jacalin-like"
+    lectin_family: "Jacalin-related"
+  IPR001480:
+    lectin_fold: "b-prism II"
+    lectin_class: "Monocot-lectin like"
+    lectin_family: "GNA-like (monocot)"
+  IPR001002:
+    lectin_fold: "small protein / Knottin"
+    lectin_class: "hevein-like"
+    lectin_family: "Hevein / chitin-binding"
+  IPR010837:
+    lectin_fold: "b-trefoil"
+    lectin_class: "Amaranthin-like"
+    lectin_family: "Amaranthin"
+  IPR018392:
+    lectin_fold: "LysM"
+    lectin_class: "LysM-like"
+    lectin_family: "LysM"
+  IPR025886:
+    lectin_fold: "PP2"
+    lectin_class: "PP2-like"
+    lectin_family: "Phloem protein 2 (PP2)"
+  IPR031979:
+    lectin_fold: "Nictaba"
+    lectin_class: "Nictaba-like"
+    lectin_family: "Nictaba"
+  IPR007047:
+    lectin_fold: "b-trefoil"
+    lectin_class: "EUL-like"
+    lectin_family: "EUL"
+  IPR021720:
+    lectin_fold: "b-sandwich / Malectin"
+    lectin_class: "Malectin-like"
+    lectin_family: "Malectin"
+  IPR001304:
+    lectin_fold: "C-type lectin"
+    lectin_class: "C-type"
+    lectin_family: "C-type lectin"
+
+# Normalize UniLectin3D fine sub-family names into canonical family buckets when needed
+unilectin_class_to_canonical_family:
+  "L-type (legume lectin)": "Legume lectin (L-type)"
+  "Ricin-like": "Ricin-B"
+  "Jacalin-like": "Jacalin-related"
+  "Monocot-lectin like": "GNA-like (monocot)"
+  "hevein-like": "Hevein / chitin-binding"
+  "Amaranthin-like": "Amaranthin"
+  "LysM-like": "LysM"
+  "PP2-like": "Phloem protein 2 (PP2)"
+  "Nictaba-like": "Nictaba"
+  "EUL-like": "EUL"
+  "Malectin-like": "Malectin"
+  "C-type": "C-type lectin"
+
+kinase_pfam_ids:
+  - PF00069
+  - PF07714

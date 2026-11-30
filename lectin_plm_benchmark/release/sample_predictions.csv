@@ -1,0 +1,4 @@
+seq_id,seq_len,task0_lectin_prob,pred_family,max_family_prob,decision
+PL_A0A023GPI8,237,1.0,Legume lectin (L-type),0.9999,Legume lectin (L-type)
+PL_A0A1D5B396,243,1.0,Legume lectin (L-type),0.9999,Legume lectin (L-type)
+NEG_arcelin_amylase_inh_P01083,153,0.0021,Hevein / chitin-binding,0.9976,NON_LECTIN
