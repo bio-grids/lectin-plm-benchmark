@@ -32,6 +32,8 @@ docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/workspace" -w /wor
 
 Supporting data (Zenodo): https://doi.org/10.5281/zenodo.24691483
 
+Archived code release v1.0.0 (Zenodo): https://doi.org/10.5281/zenodo.24691512
+
 ## Licence
 
 MIT (see LICENSE). The data are released separately under CC BY 4.0. Public inputs (UniProt, PDB, UniLectin3D, AlphaFold DB, Pfam) remain under their own terms.

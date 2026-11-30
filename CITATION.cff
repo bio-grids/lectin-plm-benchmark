@@ -10,3 +10,9 @@ authors:
     orcid: "https://orcid.org/0000-0001-7125-8269"
   - family-names: "Alam"
     given-names: "Mohammad Taufiq"
+doi: "10.5281/zenodo.24691512"
+repository-code: "https://github.com/bio-grids/lectin-plm-benchmark"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24691483"
+    description: "Supporting data archive"
