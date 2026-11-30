@@ -1,4 +1,4 @@
-# lectin-plm-benchmark
+# Lectin PLM Benchmark
 
 Code for *Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect*.
 The repository holds the analysis scripts, tests, configuration, the classifier command-line tool and figure code. Data (sequences, labels, split files, predictions, result tables, models and figure source data) are in the Zenodo archive that accompanies the article; extract the archive into the root of this repository so that the paths below exist.
@@ -30,7 +30,7 @@ docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/workspace" -w /wor
 
 ## Data archive
 
-[DATASET DOI]
+Supporting data (Zenodo): https://doi.org/10.5281/zenodo.24691483
 
 ## Licence
 
