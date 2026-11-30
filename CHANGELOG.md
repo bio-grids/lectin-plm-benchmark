@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+Figure 2 and supplementary Fig. S4 scripts: label placement and panel letter.
+
 ## 1.0.0
 
 First public release, matching the article.

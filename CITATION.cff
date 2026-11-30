@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article and this release."
 title: "Research code for homology-aware benchmarking of protein language models for plant lectin classification"
-version: "1.0.0"
-date-released: "2026-11-30"
+version: "1.0.1"
+date-released: "2026-12-01"
 license: MIT
 authors:
   - family-names: "Noor"
@@ -10,9 +10,9 @@ authors:
     orcid: "https://orcid.org/0000-0001-7125-8269"
   - family-names: "Alam"
     given-names: "Mohammad Taufiq"
-doi: "10.5281/zenodo.24691512"
+doi: "10.5281/zenodo.24693403"
 repository-code: "https://github.com/bio-grids/lectin-plm-benchmark"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24691483"
+    value: "10.5281/zenodo.24693402"
     description: "Supporting data archive"

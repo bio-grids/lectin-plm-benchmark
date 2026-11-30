@@ -169,7 +169,7 @@ def fig11b():
     P = PCA(50, random_state=0).fit_transform(StandardScaler().fit_transform(np.vstack([Xb, Xf, Xr])))
     T = TSNE(2, perplexity=30, init="pca", random_state=0, learning_rate="auto").fit_transform(P)
     Tb, Tf, Tr = T[:len(bid)], T[len(bid):len(bid) + len(Lk)], T[len(bid) + len(Lk):]
-    fig = plt.figure(figsize=(ps.W15, 3.6)); ax = fig.add_axes([0.02, 0.2, 0.96, 0.7]); ax.axis("off"); ps.panel(ax, "a", dx=0.0)
+    fig = plt.figure(figsize=(ps.W15, 3.6)); ax = fig.add_axes([0.02, 0.2, 0.96, 0.7]); ax.axis("off")
     for fam in FAMS:
         msk = np.array([lab[i] == fam and i not in rks for i in bid]); ax.scatter(Tb[msk, 0], Tb[msk, 1], s=7, color=FCOL[fam], alpha=0.65, lw=0, label=f"{FSHORT[fam]} (kinase-free)")
     msk = np.array([i in rks for i in bid]); ax.scatter(Tb[msk, 0], Tb[msk, 1], s=22, marker="*", color="#1b1f24", lw=0, label="benchmark receptor kinases")

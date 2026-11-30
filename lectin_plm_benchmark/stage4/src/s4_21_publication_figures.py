@@ -118,7 +118,7 @@ def f2_domain():
         v = np.sort([float(r["nearest_train_identity"]) for r in nn if r["rule"] == rule])
         ax.step(v, np.arange(1, len(v) + 1) / len(v), where="post", color=c, lw=1.6, label=f"{lab}, n={len(v)}")
     ax.axvline(30, color=ps.INK, lw=0.7, ls=(0, (3, 3)))
-    ax.text(31, 0.5, "30% identity", fontsize=5.8, color=ps.MUTED, rotation=90, va="center")
+    ax.text(28.5, 0.62, "30% identity", fontsize=5.8, color=ps.MUTED, rotation=90, va="center", ha="right")
     ax.set_xlabel("Identity to nearest training domain (%)")
     ax.set_ylabel("Cumulative fraction of test domains")
     ax.set_title("Measured leakage", pad=6)
