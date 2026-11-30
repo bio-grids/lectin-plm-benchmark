@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+Figure 1 script: comparator label.
+
 ## 1.0.1
 
 Figure 2 and supplementary Fig. S4 scripts: label placement and panel letter.

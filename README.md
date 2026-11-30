@@ -30,9 +30,9 @@ docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/workspace" -w /wor
 
 ## Data archive
 
-Supporting data (Zenodo): https://doi.org/10.5281/zenodo.24693402
+Supporting data (Zenodo): https://doi.org/10.5281/zenodo.24696873
 
-Archived code release v1.0.1 (Zenodo): https://doi.org/10.5281/zenodo.24693403
+Archived code release v1.0.2 (Zenodo): https://doi.org/10.5281/zenodo.24696876
 
 ## Licence
 

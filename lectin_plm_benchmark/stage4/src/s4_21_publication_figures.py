@@ -34,7 +34,7 @@ def rd(p: Path):
 
 
 def nice(c: str) -> str:
-    return c.replace("ESM2_650M_LogReg", "ESM-2 650M").replace("ESM2_650M", "ESM-2 650M").replace("_train_only", "").replace("MMseqs2_1NN", "MMseqs2 1-NN").replace("MMseqs2_iter3", "MMseqs2 iter-3").replace("AAC+DPC", "composition")
+    return c.replace("ESM2_650M_LogReg", "ESM-2 650M").replace("ESM2_650M", "ESM-2 650M").replace("_train_only", "").replace("MMseqs2_1NN", "MMseqs2 1-NN").replace("MMseqs2_iter3", "iterative MMseqs2").replace("AAC+DPC", "composition")
 
 
 # ---------------------------------------------------------------- F1 forest
